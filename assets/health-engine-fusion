@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 360" width="100%" role="img" aria-label="Multi-Domain Health Engine Fusion Flowchart: Vibration, Electrical, Hydraulic, and Thermal Monitoring fused into 17 Fault Modes and Daily Module Incidents">
+  <defs>
+    <style>
+      .bg { fill: #FFFFFF; stroke: #E2E8F0; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 16.5px; font-weight: 700; fill: #1E293B; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #64748B; }
+      .head-w { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #1E293B; }
+      .small { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 500; fill: #475569; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.5px; font-weight: 600; }
+
+      .flow-blue   { stroke: #4285F4; stroke-width: 2.2; stroke-dasharray: 6 5; fill: none; animation: dashFlow 0.9s linear infinite; }
+      .flow-red    { stroke: #EA4335; stroke-width: 2.4; stroke-dasharray: 6 5; fill: none; animation: dashFlow 0.9s linear infinite; }
+      .flow-green  { stroke: #34A853; stroke-width: 2.2; stroke-dasharray: 6 5; fill: none; animation: dashFlow 0.9s linear infinite; }
+      .health-wave { stroke: #34A853; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; fill: none; stroke-dasharray: 56; animation: wavePulse 2.4s ease-in-out infinite; }
+      .pulse       { animation: pulseDot 2s ease-in-out infinite; }
+
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 22; }
+        to   { stroke-dashoffset: 0; }
+      }
+      @keyframes wavePulse {
+        0%   { stroke-dashoffset: 56; opacity: 0.6; }
+        50%  { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: -56; opacity: 0.6; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 0.5; }
+        50%      { opacity: 1; }
+      }
+    </style>
+
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4285F4" />
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA4335" />
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34A853" />
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="1156" height="356" rx="14" class="bg" />
+
+  <circle cx="24" cy="26" r="4.5" fill="#4285F4" />
+  <circle cx="38" cy="26" r="4.5" fill="#EA4335" />
+  <circle cx="52" cy="26" r="4.5" fill="#FBBC05" />
+  <circle cx="66" cy="26" r="4.5" fill="#34A853" />
+  <text x="84" y="31" class="title">Multi-Domain Health Engine Fusion Flowchart</text>
+  <text x="1136" y="31" text-anchor="end" class="subtitle">4 Condition Monitoring Domains  →  Multi-Rate ETL  →  17-Fault Fusion Core  →  Daily Module Incidents</text>
+
+  
+  <rect x="24" y="56" width="230" height="62" rx="9" fill="#EFF6FF" stroke="#4285F4" stroke-width="1.5" />
+  <circle cx="39" cy="74" r="4" fill="#4285F4" class="pulse" />
+  <text x="50" y="78" class="label" fill="#1E3A8A">Vibration Analysis</text>
+  <text x="38" y="96" class="small">FFT · Wave · Envelope · ISO RMS</text>
+  <text x="38" y="110" class="mono" fill="#1D4ED8">1X/2X · Bearing · Looseness</text>
+
+  <rect x="24" y="128" width="230" height="62" rx="9" fill="#FEF2F2" stroke="#EA4335" stroke-width="1.5" />
+  <circle cx="39" cy="146" r="4" fill="#EA4335" class="pulse" />
+  <text x="50" y="150" class="label" fill="#991B1B">Electrical Analysis (ESA)</text>
+  <text x="38" y="168" class="small">3-Phase Current · Voltage Harmonics</text>
+  <text x="38" y="182" class="mono" fill="#B91C1C">Rotor Bar · Stator · Slip · PF</text>
+
+  <rect x="24" y="200" width="230" height="62" rx="9" fill="#FFFBEB" stroke="#F9AB00" stroke-width="1.5" />
+  <circle cx="39" cy="218" r="4" fill="#F9AB00" class="pulse" />
+  <text x="50" y="222" class="label" fill="#92400E">Hydraulic Performance</text>
+  <text x="38" y="240" class="small">Flow (Q) · Head (H) · Efficiency (η)</text>
+  <text x="38" y="254" class="mono" fill="#B45309">Cavitation · Impeller Wear</text>
+
+  <rect x="24" y="272" width="230" height="62" rx="9" fill="#F0FDF4" stroke="#34A853" stroke-width="1.5" />
+  <circle cx="39" cy="290" r="4" fill="#34A853" class="pulse" />
+  <text x="50" y="294" class="label" fill="#166534">Thermal Analysis</text>
+  <text x="38" y="312" class="small">Bearing &amp; Winding Temp · ΔT Rise</text>
+  <text x="38" y="326" class="mono" fill="#15803D">Lubrication · Overload Drift</text>
+
+  
+  <path d="M 254 87 L 284 87 L 284 195 L 314 195" class="flow-blue" marker-end="url(#arr-b)" />
+  <path d="M 254 159 L 284 159" class="flow-red" />
+  <path d="M 254 231 L 284 231 L 284 195" class="flow-blue" />
+  <path d="M 254 303 L 284 303 L 284 195" class="flow-green" />
+
+  
+  <rect x="318" y="66" width="196" height="258" rx="11" fill="#FFFFFF" stroke="#4285F4" stroke-width="1.6" />
+  <path d="M 318 77 Q 318 66 329 66 L 503 66 Q 514 66 514 77 L 514 100 L 318 100 Z" fill="#4285F4" />
+  <text x="416" y="87" text-anchor="middle" class="head-w">Multi-Rate Signal ETL</text>
+
+  <rect x="332" y="114" width="168" height="54" rx="7" fill="#F8FAFC" stroke="#DBEAFE" />
+  <text x="416" y="135" text-anchor="middle" class="label">1. Ingestion &amp; Masking</text>
+  <text x="416" y="153" text-anchor="middle" class="small">SCADA / TDMS · Run vs. Idle</text>
+
+  <rect x="332" y="180" width="168" height="54" rx="7" fill="#F8FAFC" stroke="#DBEAFE" />
+  <text x="416" y="201" text-anchor="middle" class="label">2. Quality &amp; Denoising</text>
+  <text x="416" y="219" text-anchor="middle" class="small">LOCF · Hampel · SNR Check</text>
+
+  <rect x="332" y="246" width="168" height="54" rx="7" fill="#EFF6FF" stroke="#93C5FD" />
+  <text x="416" y="267" text-anchor="middle" class="label" fill="#1E40AF">3. Temporal Sync</text>
+  <text x="416" y="285" text-anchor="middle" class="small">kHz FFT + Slow Thermal UTC</text>
+
+  <line x1="514" y1="195" x2="560" y2="195" class="flow-red" marker-end="url(#arr-r)" />
+
+  
+  <rect x="564" y="56" width="272" height="278" rx="12" fill="#FFF1F2" stroke="#EA4335" stroke-width="2" />
+  <path d="M 564 68 Q 564 56 576 56 L 824 56 Q 836 56 836 68 L 836 94 L 564 94 Z" fill="#EA4335" />
+  <text x="700" y="79" text-anchor="middle" class="head-w">HEALTH ENGINE (FUSION CORE)</text>
+
+  
+  <polygon points="608,112 627,123 627,145 608,156 589,145 589,123" fill="#FFFFFF" stroke="#334155" stroke-width="1.8" />
+  <circle cx="589" cy="123" r="3.4" fill="#4285F4" />
+  <circle cx="627" cy="123" r="3.4" fill="#EA4335" />
+  <circle cx="589" cy="145" r="3.4" fill="#F9AB00" />
+  <circle cx="627" cy="145" r="3.4" fill="#34A853" />
+  <path d="M 594 134 L 600 134 L 604 125 L 609 143 L 613 130 L 617 134 L 622 134" class="health-wave" />
+
+  <text x="640" y="128" class="label" fill="#991B1B">Cross-Domain Fusion</text>
+  <text x="640" y="145" class="small">Correlates Mech + Elec + Hyd</text>
+  <text x="640" y="159" class="small">+ Thermal signatures daily</text>
+
+  <rect x="582" y="174" width="236" height="30" rx="6" fill="#EA4335" />
+  <text x="700" y="193" text-anchor="middle" class="mono" fill="#FFFFFF">17 FAULT MODES IDENTIFIED</text>
+
+  <rect x="582" y="216" width="236" height="46" rx="7" fill="#FFFFFF" stroke="#FECACA" />
+  <text x="700" y="235" text-anchor="middle" class="label" fill="#991B1B">Physics &amp; ISO Rule Matrix</text>
+  <text x="700" y="251" text-anchor="middle" class="small">ISO 20816-3 · ISO 18436-1 Cat II</text>
+
+  <rect x="582" y="272" width="236" height="46" rx="7" fill="#FFFFFF" stroke="#FECACA" />
+  <text x="700" y="291" text-anchor="middle" class="label" fill="#991B1B">Event Deduplication</text>
+  <text x="700" y="307" text-anchor="middle" class="small">Separates sensor glitches vs. true faults</text>
+
+  
+  <path d="M 836 195 L 864 195 L 864 102 L 892 102" class="flow-blue" marker-end="url(#arr-b)" />
+  <line x1="836" y1="195" x2="892" y2="195" class="flow-red" marker-end="url(#arr-r)" />
+  <path d="M 864 195 L 864 288 L 892 288" class="flow-green" marker-end="url(#arr-g)" />
+
+  
+  <rect x="896" y="64" width="240" height="76" rx="9" fill="#EFF6FF" stroke="#4285F4" stroke-width="1.5" />
+  <text x="912" y="86" class="label" fill="#1E3A8A">Mechanical Incidents</text>
+  <text x="912" y="104" class="small">Unbalance · Misalignment · Bearing</text>
+  <text x="912" y="122" class="mono" fill="#1D4ED8">Daily Event Log → PINN Input 1</text>
+
+  <rect x="896" y="157" width="240" height="76" rx="9" fill="#FEF2F2" stroke="#EA4335" stroke-width="1.5" />
+  <text x="912" y="179" class="label" fill="#991B1B">Electrical Incidents</text>
+  <text x="912" y="197" class="small">Rotor Bar · Stator · Voltage Unbal.</text>
+  <text x="912" y="215" class="mono" fill="#B91C1C">Daily Event Log → PINN Input 2</text>
+
+  <rect x="896" y="250" width="240" height="76" rx="9" fill="#F0FDF4" stroke="#34A853" stroke-width="1.5" />
+  <text x="912" y="272" class="label" fill="#166534">Hydraulic &amp; Thermal Events</text>
+  <text x="912" y="290" class="small">Cavitation · Seal Wear · ΔT Spike</text>
+  <text x="912" y="308" class="mono" fill="#15803D">Daily Event Log → PINN Input 3</text>
+</svg>
