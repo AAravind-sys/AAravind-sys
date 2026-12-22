@@ -61,36 +61,6 @@ I bridge **first-principles rotating machinery engineering**, a **Multi-Domain H
 
 ---
 
-## 🚀 Flagship Repositories *(Full-Stack Industrial AI Portfolio)*
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔵 <a href="https://github.com/AAravind-sys/physics-informed-pump-twin">physics-informed-pump-twin</a></h3>
-      <p><b>Physics-Informed &amp; Physics-Encoded Digital Twin + MILP Optimizer.</b> Enforces hydraulic affinity laws and bounded efficiency layers inside the architecture to eliminate impossible predictions and reduce pumping energy.</p>
-      <p><code>PyTorch</code> <code>PINNs</code> <code>Physics-Encoded NN</code> <code>SciPy MILP</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔴 <a href="https://github.com/AAravind-sys/pump-pdm-anomaly-rul">pump-pdm-anomaly-rul</a></h3>
-      <p><b>Multi-Domain Health Engine ETL, Anomaly Detection &amp; RUL.</b> Modular OOP pipeline fusing vibration (FFT), electrical, hydraulic &amp; thermal features into leak-free anomaly scores, LSTM-AE, and SHAP root-cause attribution.</p>
-      <p><code>Python</code> <code>FFT</code> <code>ESA</code> <code>LSTM-AE</code> <code>SHAP</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🟡 <a href="https://github.com/AAravind-sys/timeseries-transformer-pdm">timeseries-transformer-pdm</a></h3>
-      <p><b>Univariate &amp; Multivariate Forecasting Benchmark.</b> Chronological benchmarking of <b>PatchTST</b> &amp; <b>Amazon Chronos</b> against Prophet &amp; LSTM across numerical degradation curves and incident-based fault horizons.</p>
-      <p><code>Transformers</code> <code>Chronos</code> <code>PatchTST</code> <code>Prophet</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🟢 <a href="https://github.com/AAravind-sys/industrial-slm-fault-copilot">industrial-slm-fault-copilot</a></h3>
-      <p><b>Explainable AI Agent (Decoder-Only Transformer).</b> Fine-tuned local decoder-only Transformer + hybrid diagnostic knowledge retrieval translating daily Health Engine incidents into structured root-cause work orders.</p>
-      <p><code>Decoder-Only Transformer</code> <code>Explainable AI</code> <code>LangGraph</code> <code>Ollama</code></p>
-    </td>
-  </tr>
-</table>
-
----
 
 ## 🔀 Deep-Dive System Architecture
 
