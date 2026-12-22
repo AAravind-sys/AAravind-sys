@@ -1,0 +1,575 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 520" width="100%" role="img" aria-label="End-to-End Industrial AI Pipeline: Static 3D Rotating Machinery to Multi-Domain Health Engine to Physics-Informed and Physics-Encoded ML to Explainable AI Agent">
+  <defs>
+    <style>
+      .bg { fill: #FFFFFF; stroke: #E2E8F0; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #1E293B; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #64748B; }
+      .card-head { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #1E293B; }
+      .sub-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #334155; }
+      .small { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 9px; font-weight: 500; fill: #64748B; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9px; font-weight: 600; }
+      .foot { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 700; }
+
+      /* Live flowing connections */
+      .flow-blue   { stroke: #4285F4; stroke-width: 2.4; stroke-dasharray: 6 6; fill: none; animation: dashFlow 0.9s linear infinite; }
+      .flow-red    { stroke: #EA4335; stroke-width: 2.2; stroke-dasharray: 5 5; fill: none; animation: dashFlow 0.9s linear infinite; }
+      .flow-yellow { stroke: #F9AB00; stroke-width: 2.4; stroke-dasharray: 6 6; fill: none; animation: dashFlow 0.9s linear infinite; }
+      .flow-loop   { stroke: #D97706; stroke-width: 2; stroke-dasharray: 5 4; fill: none; animation: dashFlow 1.0s linear infinite; }
+
+      /* Neural network synapses */
+      .syn-base { stroke: #FCD34D; stroke-width: 1; opacity: 0.55; }
+      .syn-live { stroke: #F59E0B; stroke-width: 1.6; stroke-dasharray: 4 5; fill: none; animation: dashFlow 1.0s linear infinite; }
+      .syn-blue { stroke: #4285F4; stroke-width: 1.4; stroke-dasharray: 4 5; fill: none; animation: dashFlow 1.2s linear infinite; opacity: 0.85; }
+
+      /* Health pulse &amp; node status indicators */
+      .pulse-core { animation: pulseNode 2s ease-in-out infinite; }
+      .health-wave { stroke: #34A853; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; fill: none; stroke-dasharray: 48; animation: wavePulse 2.4s ease-in-out infinite; }
+      .node-in  { animation: pulseNode 2.4s ease-in-out 0s infinite; }
+      .node-h1  { animation: pulseNode 2.4s ease-in-out 0.35s infinite; }
+      .node-h2  { animation: pulseNode 2.4s ease-in-out 0.7s infinite; }
+      .node-out { animation: pulseNode 2.4s ease-in-out 1.05s infinite; }
+
+      /* Incident forecast bars */
+      .inc-b1 { transform-origin: bottom; transform-box: fill-box; animation: barPulse 1.8s ease-in-out infinite; }
+      .inc-b2 { transform-origin: bottom; transform-box: fill-box; animation: barPulse 2.1s ease-in-out 0.3s infinite; }
+      .inc-b3 { transform-origin: bottom; transform-box: fill-box; animation: barPulse 1.6s ease-in-out 0.6s infinite; }
+
+      /* Explainable AI Agent Q&amp;A loop (6s) */
+      .qa-user  { animation: showUser 6s ease-in-out infinite; }
+      .qa-think { animation: showThink 6s ease-in-out infinite; }
+      .qa-bot   { animation: showBot 6s ease-in-out infinite; }
+      .gauge-arc { stroke-dasharray: 126; stroke-dashoffset: 14; animation: gaugeBreath 3.5s ease-in-out infinite; }
+
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 24; }
+        to   { stroke-dashoffset: 0; }
+      }
+      @keyframes pulseNode {
+        0%, 100% { opacity: 0.65; }
+        50%      { opacity: 1; }
+      }
+      @keyframes wavePulse {
+        0%   { stroke-dashoffset: 48; opacity: 0.6; }
+        50%  { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: -48; opacity: 0.6; }
+      }
+      @keyframes barPulse {
+        0%, 100% { transform: scaleY(0.8); }
+        50%      { transform: scaleY(1.15); }
+      }
+      @keyframes showUser {
+        0%, 6%   { opacity: 0; transform: translateY(4px); }
+        12%, 94% { opacity: 1; transform: translateY(0px); }
+        100%     { opacity: 0; }
+      }
+      @keyframes showThink {
+        0%, 16%  { opacity: 0; }
+        22%, 36% { opacity: 1; }
+        42%, 100%{ opacity: 0; }
+      }
+      @keyframes showBot {
+        0%, 38%  { opacity: 0; transform: translateY(5px); }
+        46%, 94% { opacity: 1; transform: translateY(0px); }
+        100%     { opacity: 0; }
+      }
+      @keyframes gaugeBreath {
+        0%, 100% { stroke-dashoffset: 14; }
+        50%      { stroke-dashoffset: 22; }
+      }
+    </style>
+
+    
+    <linearGradient id="cyl-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DBEAFE" />
+      <stop offset="35%" stop-color="#FFFFFF" />
+      <stop offset="75%" stop-color="#BFDBFE" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+    <linearGradient id="volute-grad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="48%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+    <linearGradient id="tower-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BFDBFE" />
+      <stop offset="40%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+    <linearGradient id="shaft-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="45%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+    <linearGradient id="nacelle-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF" />
+      <stop offset="50%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4285F4" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA4335" />
+    </marker>
+    <marker id="arr-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F9AB00" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706" />
+    </marker>
+  </defs>
+
+  
+  <rect x="2" y="2" width="1236" height="516" rx="16" class="bg" />
+
+  
+  <circle cx="26" cy="28" r="5" fill="#4285F4" />
+  <circle cx="41" cy="28" r="5" fill="#EA4335" />
+  <circle cx="56" cy="28" r="5" fill="#FBBC05" />
+  <circle cx="71" cy="28" r="5" fill="#34A853" />
+  <text x="90" y="33" class="title">Industrial AI Architecture &amp; Live End-to-End Mechanism</text>
+  <text x="1216" y="33" text-anchor="end" class="subtitle">Rotating Assets  →  Health Engine (17 Faults)  →  PINN / Physics-Encoded ML  →  Explainable AI Agent</text>
+
+  
+  <g id="block-1">
+    <rect x="20" y="52" width="276" height="448" rx="12" fill="#FFFFFF" stroke="#4285F4" stroke-width="1.8" />
+    <path d="M 20 64 Q 20 52 32 52 L 284 52 Q 296 52 296 64 L 296 92 L 20 92 Z" fill="#4285F4" />
+    <text x="34" y="77" class="card-head">01 | Industry Domain &amp; 3D Assets</text>
+
+    
+    <rect x="32" y="104" width="252" height="112" rx="8" fill="#F8FAFC" stroke="#DBEAFE" />
+    
+    <line x1="42" y1="150" x2="264" y2="150" stroke="#CBD5E1" stroke-width="0.8" stroke-dasharray="6 3 2 3" />
+
+    
+    <polygon points="44,179 246,179 262,167 60,167" fill="#E2E8F0" stroke="#64748B" stroke-width="1" />
+    <polygon points="44,179 246,179 246,184 44,184" fill="#CBD5E1" stroke="#475569" stroke-width="1" />
+    <polygon points="246,179 262,167 262,172 246,184" fill="#94A3B8" stroke="#475569" stroke-width="1" />
+
+    
+    
+    <polygon points="62,167 57,175 74,175 76,167" fill="#BFDBFE" stroke="#1E40AF" stroke-width="1" />
+    <polygon points="103,167 101,175 118,175 116,167" fill="#BFDBFE" stroke="#1E40AF" stroke-width="1" />
+    <ellipse cx="64" cy="150" rx="8" ry="18" fill="#93C5FD" stroke="#1E40AF" stroke-width="1.3" />
+    
+    <path d="M 64 132 L 116 132 A 8 18 0 0 1 116 168 L 64 168 A 8 18 0 0 1 64 132 Z" fill="url(#cyl-blue)" stroke="#1D4ED8" stroke-width="1.4" />
+    
+    <line x1="68" y1="136" x2="112" y2="136" stroke="#3B82F6" stroke-width="1" />
+    <line x1="66" y1="141" x2="110" y2="141" stroke="#3B82F6" stroke-width="1" />
+    <line x1="65" y1="146" x2="109" y2="146" stroke="#60A5FA" stroke-width="0.9" />
+    <line x1="65" y1="154" x2="109" y2="154" stroke="#60A5FA" stroke-width="0.9" />
+    <line x1="66" y1="159" x2="110" y2="159" stroke="#2563EB" stroke-width="1" />
+    <line x1="68" y1="164" x2="112" y2="164" stroke="#2563EB" stroke-width="1" />
+    
+    <ellipse cx="116" cy="150" rx="8" ry="18" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.4" />
+    <ellipse cx="119" cy="150" rx="4.5" ry="9" fill="#DBEAFE" stroke="#1E40AF" stroke-width="1.1" />
+    
+    <polygon points="78,121 86,116 105,116 97,121" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.1" />
+    <polygon points="78,121 97,121 97,132 78,132" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.1" />
+    <polygon points="97,121 105,116 105,127 97,132" fill="#93C5FD" stroke="#1D4ED8" stroke-width="1.1" />
+
+    
+    <rect x="120" y="147" width="48" height="6" fill="url(#shaft-grad)" stroke="#1E3A8A" stroke-width="1.1" />
+    
+    <ellipse cx="137" cy="150" rx="3.5" ry="10" fill="#93C5FD" stroke="#1E40AF" stroke-width="1.2" />
+    <rect x="137" y="140" width="8" height="20" fill="url(#cyl-blue)" stroke="#1E40AF" stroke-width="1" />
+    <ellipse cx="145" cy="150" rx="3.5" ry="10" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.2" />
+    
+    <polygon points="165,156 161,175 182,175 178,156" fill="#DBEAFE" stroke="#1E40AF" stroke-width="1.1" />
+    <rect x="160" y="143" width="24" height="14" rx="2" fill="url(#cyl-blue)" stroke="#1D4ED8" stroke-width="1.2" />
+
+    
+    
+    <polygon points="196,169 192,175 224,175 220,169" fill="#BFDBFE" stroke="#1E40AF" stroke-width="1.1" />
+    
+    <rect x="208" y="117" width="14" height="21" fill="url(#tower-grad)" stroke="#1D4ED8" stroke-width="1.3" />
+    <ellipse cx="215" cy="117" rx="13" ry="4.2" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.3" />
+    <ellipse cx="215" cy="117" rx="6.5" ry="2.1" fill="#1E3A8A" />
+    
+    <ellipse cx="201" cy="150" rx="19" ry="22" fill="#93C5FD" stroke="#1E40AF" stroke-width="1.3" />
+    <ellipse cx="207" cy="150" rx="19" ry="22" fill="url(#volute-grad)" stroke="#1D4ED8" stroke-width="1.6" />
+    
+    <ellipse cx="207" cy="150" rx="12.5" ry="14.5" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1" stroke-dasharray="2.5 1.5" />
+    <path d="M 207 150 Q 211 141 206 137" fill="none" stroke="#1D4ED8" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M 207 150 Q 216 146 218 151" fill="none" stroke="#1D4ED8" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M 207 150 Q 214 159 209 163" fill="none" stroke="#1D4ED8" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M 207 150 Q 202 159 199 156" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M 207 150 Q 198 152 196 147" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M 207 150 Q 200 142 203 138" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" />
+    <ellipse cx="207" cy="150" rx="3" ry="3.5" fill="#1E40AF" />
+    
+    <rect x="220" y="143" width="16" height="14" fill="url(#cyl-blue)" stroke="#1D4ED8" stroke-width="1.2" />
+    <ellipse cx="236" cy="150" rx="5.5" ry="12" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.3" />
+    <ellipse cx="236" cy="150" rx="2.8" ry="6.5" fill="#1E3A8A" />
+
+    
+    <circle cx="116" cy="132" r="2.8" fill="#34A853" stroke="#FFFFFF" stroke-width="0.9" class="pulse-core" />
+    <circle cx="172" cy="143" r="2.8" fill="#4285F4" stroke="#FFFFFF" stroke-width="0.9" class="pulse-core" />
+
+    <text x="158" y="198" text-anchor="middle" class="sub-label">Centrifugal Pump + Motor Skid</text>
+    <text x="158" y="209" text-anchor="middle" class="small">3D Coupled Train · BWSSB · BMC · AODD</text>
+
+    
+    <rect x="32" y="224" width="120" height="124" rx="8" fill="#F8FAFC" stroke="#DBEAFE" />
+    
+    <ellipse cx="94" cy="316" rx="23" ry="5.5" fill="#E2E8F0" stroke="#64748B" stroke-width="1" />
+    <ellipse cx="94" cy="313" rx="10" ry="2.8" fill="#CBD5E1" stroke="#475569" stroke-width="0.9" />
+    
+    <path d="M 88 313 L 91.5 262 L 96.5 262 L 100 313 Z" fill="url(#tower-grad)" stroke="#1D4ED8" stroke-width="1.2" />
+    <path d="M 89.2 296 Q 94 298 98.8 296" fill="none" stroke="#60A5FA" stroke-width="0.9" />
+    <path d="M 90.4 279 Q 94 281 97.6 279" fill="none" stroke="#60A5FA" stroke-width="0.9" />
+    
+    <ellipse cx="86" cy="260" rx="24" ry="30" transform="rotate(-10 86 260)" fill="none" stroke="#BFDBFE" stroke-width="1" stroke-dasharray="3 3" />
+    
+    <polygon points="88,255 110,251 114,254 92,258" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.1" />
+    <polygon points="92,258 114,254 114,264 92,267" fill="#BFDBFE" stroke="#1D4ED8" stroke-width="1.1" />
+    <line x1="104" y1="258" x2="111" y2="257" stroke="#1E40AF" stroke-width="0.9" />
+    <line x1="104" y1="261" x2="111" y2="260" stroke="#1E40AF" stroke-width="0.9" />
+    
+    
+    <path d="M 85 256 L 87 256 L 93 231 Q 91 229 89 231 L 84 247 Z" fill="url(#tower-grad)" stroke="#1D4ED8" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="86" y1="255" x2="90.5" y2="233" stroke="#60A5FA" stroke-width="0.7" />
+    
+    <path d="M 83 261 L 85 263 L 57 281 Q 55 280 56 278 L 72 263 Z" fill="url(#cyl-blue)" stroke="#1D4ED8" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="83" y1="262" x2="59" y2="279" stroke="#60A5FA" stroke-width="0.7" />
+    
+    <path d="M 88 262 L 90 260 L 116 284 Q 115 286 112 285 L 95 273 Z" fill="url(#cyl-blue)" stroke="#1D4ED8" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="89" y1="262" x2="112" y2="283" stroke="#60A5FA" stroke-width="0.7" />
+    
+    <ellipse cx="87" cy="260" rx="3.2" ry="5.5" fill="#93C5FD" stroke="#1E40AF" stroke-width="1.1" />
+    <path d="M 87 254.5 Q 75 260 87 265.5 Z" fill="url(#cyl-blue)" stroke="#1E40AF" stroke-width="1.2" />
+    <circle cx="81" cy="260" r="1.4" fill="#1E40AF" />
+
+    <text x="92" y="332" text-anchor="middle" class="sub-label">Wind Turbine</text>
+    <text x="92" y="343" text-anchor="middle" class="small">3D Rotor · Airfoil Blades</text>
+
+    
+    <rect x="164" y="224" width="120" height="124" rx="8" fill="#F8FAFC" stroke="#DBEAFE" />
+    
+    <line x1="168" y1="274" x2="280" y2="274" stroke="#CBD5E1" stroke-width="0.8" stroke-dasharray="5 3 2 3" />
+    
+    <path d="M 248 261 L 265 266 L 265 282 L 248 287 Z" fill="url(#nacelle-grad)" stroke="#1D4ED8" stroke-width="1.2" />
+    <ellipse cx="265" cy="274" rx="3" ry="8" fill="#1E3A8A" stroke="#1E40AF" stroke-width="1" />
+    <path d="M 265 269 L 277 274 L 265 279 Z" fill="url(#cyl-blue)" stroke="#1E40AF" stroke-width="1.1" />
+
+    
+    <path d="M 183 295 Q 216 304 248 292 L 253 287 L 248 284 Q 216 294 185 288 Z" fill="url(#nacelle-grad)" stroke="#1D4ED8" stroke-width="1.3" />
+    
+    <path d="M 183 253 Q 216 244 248 256 L 253 261 L 248 264 Q 216 254 185 260 Z" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.3" />
+
+    
+    <line x1="186" y1="274" x2="262" y2="274" stroke="#1E3A8A" stroke-width="2" />
+
+    
+    <ellipse cx="201" cy="274" rx="4.2" ry="14.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2" />
+    <ellipse cx="209" cy="274" rx="3.8" ry="12.5" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2" />
+    <ellipse cx="217" cy="274" rx="3.4" ry="10.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2" />
+    
+    <path d="M 220 264 L 233 265 L 233 283 L 220 284 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.1" />
+    <line x1="223" y1="269" x2="230" y2="269" stroke="#F59E0B" stroke-width="1.1" />
+    <line x1="223" y1="279" x2="230" y2="279" stroke="#F59E0B" stroke-width="1.1" />
+    
+    <ellipse cx="239" cy="274" rx="3.6" ry="11.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2" />
+    <ellipse cx="247" cy="274" rx="4.2" ry="13.5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.2" />
+
+    
+    <ellipse cx="183" cy="274" rx="8.5" ry="21" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.6" />
+    <ellipse cx="183.5" cy="274" rx="6.5" ry="17.5" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1" />
+    
+    <line x1="183" y1="257" x2="184" y2="291" stroke="#1E40AF" stroke-width="1.4" />
+    <line x1="178" y1="263" x2="189" y2="285" stroke="#1D4ED8" stroke-width="1.3" />
+    <line x1="189" y1="263" x2="178" y2="285" stroke="#1D4ED8" stroke-width="1.3" />
+    <line x1="177" y1="274" x2="190" y2="274" stroke="#2563EB" stroke-width="1.2" />
+    
+    <path d="M 185 269 Q 172 274 185 279 Z" fill="#1E40AF" stroke="#1E3A8A" stroke-width="1" />
+    <circle cx="181" cy="273" r="1.2" fill="#FFFFFF" />
+
+    <text x="224" y="332" text-anchor="middle" class="sub-label">Aircraft Engine</text>
+    <text x="224" y="343" text-anchor="middle" class="small">3D Turbofan Cutaway</text>
+
+    
+    <rect x="32" y="356" width="252" height="42" rx="8" fill="#EFF6FF" stroke="#BFDBFE" />
+    <text x="158" y="372" text-anchor="middle" class="sub-label" fill="#1E40AF">Multi-Domain Telemetry DAQ</text>
+    <text x="158" y="388" text-anchor="middle" class="mono" fill="#1D4ED8">Vib · ESA · Pressure · Flow · Thermal</text>
+
+    <rect x="32" y="406" width="252" height="42" rx="8" fill="#F8FAFC" stroke="#DBEAFE" />
+    <text x="158" y="422" text-anchor="middle" class="sub-label">Physics &amp; ISO Domain Grounding</text>
+    <text x="158" y="438" text-anchor="middle" class="mono" fill="#2563EB">ISO 18436-1 Cat II · ISO 20816-3</text>
+
+    
+    <rect x="32" y="460" width="252" height="28" rx="6" fill="#E8F0FE" />
+    <text x="158" y="478" text-anchor="middle" class="foot" fill="#1967D2">Rotating Asset Telemetry</text>
+  </g>
+
+  
+  <line x1="298" y1="268" x2="324" y2="268" class="flow-blue" marker-end="url(#arr-blue)" />
+  <line x1="298" y1="284" x2="324" y2="284" class="flow-blue" />
+
+  
+  <g id="block-2">
+    <rect x="328" y="52" width="276" height="448" rx="12" fill="#FFFFFF" stroke="#EA4335" stroke-width="1.8" />
+    <path d="M 328 64 Q 328 52 340 52 L 592 52 Q 604 52 604 64 L 604 92 L 328 92 Z" fill="#EA4335" />
+    <text x="342" y="77" class="card-head">02 | Health Engine &amp; Signal ETL</text>
+
+    <text x="342" y="112" class="label">Multi-Domain Condition Monitoring Fusion</text>
+
+    
+    <rect x="340" y="120" width="122" height="44" rx="7" fill="#FEF2F2" stroke="#FCA5A5" />
+    <circle cx="351" cy="133" r="3.5" fill="#4285F4" class="pulse-core" />
+    <text x="359" y="136" class="sub-label">Vibration (FFT)</text>
+    <text x="348" y="153" class="small">Wave · 1X/2X · Bearing</text>
+
+    <rect x="470" y="120" width="122" height="44" rx="7" fill="#FEF2F2" stroke="#FCA5A5" />
+    <circle cx="481" cy="133" r="3.5" fill="#EA4335" class="pulse-core" />
+    <text x="489" y="136" class="sub-label">Electrical (ESA)</text>
+    <text x="478" y="153" class="small">Rotor Bar · Stator · Slip</text>
+
+    <rect x="340" y="172" width="122" height="44" rx="7" fill="#FEF2F2" stroke="#FCA5A5" />
+    <circle cx="351" cy="185" r="3.5" fill="#F9AB00" class="pulse-core" />
+    <text x="359" y="188" class="sub-label">Hydraulic (Q-H)</text>
+    <text x="348" y="205" class="small">Cavitation · Wear · η</text>
+
+    <rect x="470" y="172" width="122" height="44" rx="7" fill="#FEF2F2" stroke="#FCA5A5" />
+    <circle cx="481" cy="185" r="3.5" fill="#34A853" class="pulse-core" />
+    <text x="489" y="188" class="sub-label">Thermal Analysis</text>
+    <text x="478" y="205" class="small">Bearing · Winding Heat</text>
+
+    
+    <path d="M 401 216 L 401 226 L 446 226 L 446 238" class="flow-red" />
+    <path d="M 531 216 L 531 226 L 486 226 L 486 238" class="flow-red" />
+    <line x1="466" y1="164" x2="466" y2="238" class="flow-red" marker-end="url(#arr-red)" />
+
+    
+    <rect x="340" y="242" width="252" height="74" rx="10" fill="#FFF1F2" stroke="#EA4335" stroke-width="1.8" />
+    
+    <polygon points="365,261 380,270 380,288 365,297 350,288 350,270" fill="#FFFFFF" stroke="#334155" stroke-width="1.6" />
+    
+    <circle cx="350" cy="270" r="2.8" fill="#4285F4" />
+    <circle cx="380" cy="270" r="2.8" fill="#EA4335" />
+    <circle cx="350" cy="288" r="2.8" fill="#F9AB00" />
+    <circle cx="380" cy="288" r="2.8" fill="#34A853" />
+    
+    <path d="M 354 279 L 359 279 L 362 272 L 366 286 L 369 276 L 372 279 L 376 279" class="health-wave" />
+
+    <text x="388" y="261" class="label" fill="#991B1B">HEALTH ENGINE (FUSION CORE)</text>
+    <rect x="388" y="268" width="192" height="20" rx="5" fill="#EA4335" />
+    <text x="484" y="281" text-anchor="middle" class="mono" fill="#FFFFFF">17 FAULT MODES IDENTIFIED</text>
+    <text x="388" y="305" class="small" fill="#991B1B">Fuses all domains → Daily Module Incidents</text>
+
+    
+    <line x1="466" y1="316" x2="466" y2="334" class="flow-red" marker-end="url(#arr-red)" />
+
+    
+    <rect x="340" y="338" width="78" height="24" rx="5" fill="#EFF6FF" stroke="#93C5FD" />
+    <text x="379" y="353" text-anchor="middle" class="mono" fill="#1E40AF">Mech Events</text>
+    <rect x="427" y="338" width="78" height="24" rx="5" fill="#FEF2F2" stroke="#FCA5A5" />
+    <text x="466" y="353" text-anchor="middle" class="mono" fill="#B91C1C">Elec Events</text>
+    <rect x="514" y="338" width="78" height="24" rx="5" fill="#F0FDF4" stroke="#86EFAC" />
+    <text x="553" y="353" text-anchor="middle" class="mono" fill="#166534">Hyd/Therm</text>
+
+    
+    <text x="342" y="384" class="label">Production ETL Pipeline</text>
+    <rect x="340" y="394" width="72" height="52" rx="7" fill="#FFFFFF" stroke="#EA4335" stroke-width="1.3" />
+    <text x="376" y="416" text-anchor="middle" class="mono" fill="#B91C1C">SCADA</text>
+    <text x="376" y="432" text-anchor="middle" class="small">TDMS / SQL</text>
+
+    <line x1="412" y1="420" x2="430" y2="420" class="flow-red" />
+
+    <rect x="430" y="394" width="72" height="52" rx="7" fill="#FFFFFF" stroke="#EA4335" stroke-width="1.3" />
+    <text x="466" y="416" text-anchor="middle" class="mono" fill="#B91C1C">Clean</text>
+    <text x="466" y="432" text-anchor="middle" class="small">LOCF · Mask</text>
+
+    <line x1="502" y1="420" x2="520" y2="420" class="flow-red" />
+
+    <rect x="520" y="394" width="72" height="52" rx="7" fill="#FFFFFF" stroke="#EA4335" stroke-width="1.3" />
+    <text x="556" y="416" text-anchor="middle" class="mono" fill="#B91C1C">Incidents</text>
+    <text x="556" y="432" text-anchor="middle" class="small">Daily Events</text>
+
+    
+    <rect x="340" y="460" width="252" height="28" rx="6" fill="#FCE8E6" />
+    <text x="466" y="478" text-anchor="middle" class="foot" fill="#C5221F">Multi-Domain Fusion → Daily Events</text>
+  </g>
+
+  
+  <line x1="606" y1="268" x2="632" y2="268" class="flow-red" marker-end="url(#arr-red)" />
+  <line x1="606" y1="284" x2="632" y2="284" class="flow-red" />
+
+  
+  <g id="block-3">
+    <rect x="636" y="52" width="276" height="448" rx="12" fill="#FFFFFF" stroke="#F9AB00" stroke-width="1.8" />
+    <path d="M 636 64 Q 636 52 648 52 L 900 52 Q 912 52 912 64 L 912 92 L 636 92 Z" fill="#F9AB00" />
+    <text x="650" y="77" class="card-head">03 | PINN, Physics-Encoded &amp; ML</text>
+
+    <text x="650" y="112" class="label">Physics-Informed &amp; Physics-Encoded NN</text>
+
+    
+    <rect x="648" y="120" width="252" height="174" rx="8" fill="#FFFBEB" stroke="#FDE68A" />
+
+    <text x="716" y="132" text-anchor="middle" class="small">3 Inputs</text>
+    <text x="764" y="132" text-anchor="middle" class="small">Hidden 1</text>
+    <text x="808" y="132" text-anchor="middle" class="small">Hidden 2</text>
+    <text x="875" y="132" text-anchor="middle" class="small">Output</text>
+
+    
+    <line x1="716" y1="150" x2="764" y2="142" class="syn-live" />
+    <line x1="716" y1="150" x2="764" y2="169" class="syn-base" />
+    <line x1="716" y1="150" x2="764" y2="196" class="syn-blue" />
+    <line x1="716" y1="150" x2="764" y2="223" class="syn-base" />
+
+    <line x1="716" y1="183" x2="764" y2="142" class="syn-base" />
+    <line x1="716" y1="183" x2="764" y2="169" class="syn-live" />
+    <line x1="716" y1="183" x2="764" y2="196" class="syn-live" />
+    <line x1="716" y1="183" x2="764" y2="223" class="syn-base" />
+
+    <line x1="716" y1="216" x2="764" y2="142" class="syn-base" />
+    <line x1="716" y1="216" x2="764" y2="169" class="syn-blue" />
+    <line x1="716" y1="216" x2="764" y2="196" class="syn-base" />
+    <line x1="716" y1="216" x2="764" y2="223" class="syn-live" />
+
+    
+    <line x1="764" y1="142" x2="808" y2="154" class="syn-live" />
+    <line x1="764" y1="142" x2="808" y2="183" class="syn-base" />
+    <line x1="764" y1="142" x2="808" y2="212" class="syn-base" />
+
+    <line x1="764" y1="169" x2="808" y2="154" class="syn-base" />
+    <line x1="764" y1="169" x2="808" y2="183" class="syn-live" />
+    <line x1="764" y1="169" x2="808" y2="212" class="syn-blue" />
+
+    <line x1="764" y1="196" x2="808" y2="154" class="syn-blue" />
+    <line x1="764" y1="196" x2="808" y2="183" class="syn-live" />
+    <line x1="764" y1="196" x2="808" y2="212" class="syn-base" />
+
+    <line x1="764" y1="223" x2="808" y2="154" class="syn-base" />
+    <line x1="764" y1="223" x2="808" y2="183" class="syn-base" />
+    <line x1="764" y1="223" x2="808" y2="212" class="syn-live" />
+
+    
+    <line x1="808" y1="154" x2="841" y2="174" class="syn-live" />
+    <line x1="808" y1="183" x2="841" y2="183" class="syn-live" />
+    <line x1="808" y1="212" x2="841" y2="192" class="syn-live" />
+    <line x1="848" y1="183" x2="866" y2="183" class="flow-yellow" />
+
+    
+    <path d="M 875 194 L 875 256 L 856 256" class="flow-loop" />
+    <path d="M 702 256 L 678 256 L 678 240 L 764 240 L 764 233" class="flow-loop" marker-end="url(#arr-amber)" />
+    <path d="M 764 240 L 808 240 L 808 222" class="flow-loop" marker-end="url(#arr-amber)" />
+
+    
+    <circle cx="716" cy="150" r="6.5" fill="#4285F4" class="node-in" />
+    <circle cx="716" cy="183" r="6.5" fill="#EA4335" class="node-in" />
+    <circle cx="716" cy="216" r="6.5" fill="#0EA5E9" class="node-in" />
+    <text x="705" y="153" text-anchor="end" class="small" fill="#1E3A8A">Mech Inc.</text>
+    <text x="705" y="186" text-anchor="end" class="small" fill="#991B1B">Elec Inc.</text>
+    <text x="705" y="219" text-anchor="end" class="small" fill="#0369A1">Hyd Inc.</text>
+
+    
+    <circle cx="764" cy="142" r="6" fill="#F9AB00" stroke="#FFFFFF" stroke-width="1.2" class="node-h1" />
+    <circle cx="764" cy="169" r="6" fill="#F9AB00" stroke="#FFFFFF" stroke-width="1.2" class="node-h1" />
+    <circle cx="764" cy="196" r="6" fill="#F9AB00" stroke="#FFFFFF" stroke-width="1.2" class="node-h1" />
+    <circle cx="764" cy="223" r="6" fill="#F9AB00" stroke="#FFFFFF" stroke-width="1.2" class="node-h1" />
+
+    
+    <circle cx="808" cy="154" r="6" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.2" class="node-h2" />
+    <circle cx="808" cy="183" r="6" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.2" class="node-h2" />
+    <circle cx="808" cy="212" r="6" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.2" class="node-h2" />
+
+    
+    <rect x="833" y="160" width="16" height="46" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3" />
+    <text x="841" y="186" text-anchor="middle" class="mono" fill="#92400E">PE</text>
+
+    
+    <circle cx="875" cy="183" r="9.5" fill="#34A853" stroke="#DCFCE7" stroke-width="2.5" class="node-out" />
+    <text x="875" y="158" text-anchor="middle" class="mono" fill="#15803D">System</text>
+    <text x="875" y="168" text-anchor="middle" class="mono" fill="#15803D">Health</text>
+
+    
+    <rect x="702" y="246" width="154" height="20" rx="5" fill="#FEF3C7" stroke="#D97706" stroke-width="1" />
+    <text x="779" y="259" text-anchor="middle" class="mono" fill="#92400E">L_tot = L_data + λ·L_phys</text>
+
+    <text x="774" y="286" text-anchor="middle" class="small" fill="#92400E">Physics-Informed Loop + Physics-Encoded Bounds</text>
+
+    
+    <text x="650" y="314" class="label">Numerical &amp; Incident Forecasting</text>
+    <rect x="648" y="321" width="120" height="19" rx="5" fill="#FEF3C7" stroke="#FCD34D" />
+    <text x="708" y="334" text-anchor="middle" class="mono" fill="#92400E">Univariate Forecast</text>
+    <rect x="776" y="321" width="124" height="19" rx="5" fill="#E8F0FE" stroke="#93C5FD" />
+    <text x="838" y="334" text-anchor="middle" class="mono" fill="#1E40AF">Multivariate Forecast</text>
+
+    <rect x="648" y="346" width="252" height="104" rx="8" fill="#FFFFFF" stroke="#FDE68A" />
+    <line x1="658" y1="368" x2="890" y2="368" stroke="#EA4335" stroke-width="1.2" stroke-dasharray="4 3" />
+    <text x="888" y="363" text-anchor="end" class="small" fill="#DC2626">ISO 20816-3 Limit</text>
+
+    <rect x="668" y="416" width="8" height="14" rx="1.5" fill="#FECACA" />
+    <rect x="692" y="412" width="8" height="18" rx="1.5" fill="#FECACA" />
+    <rect x="720" y="408" width="8" height="22" rx="1.5" fill="#FCA5A5" />
+    <rect x="752" y="402" width="8" height="28" rx="1.5" fill="#F87171" />
+    <rect x="794" y="396" width="9" height="34" rx="1.5" fill="#FBBF24" class="inc-b1" />
+    <rect x="826" y="388" width="9" height="42" rx="1.5" fill="#F59E0B" class="inc-b2" />
+    <rect x="858" y="378" width="9" height="52" rx="1.5" fill="#EA4335" class="inc-b3" />
+    <line x1="658" y1="430" x2="890" y2="430" stroke="#CBD5E1" stroke-width="1" />
+
+    <path d="M 660 422 Q 700 416 734 406 T 776 392" fill="none" stroke="#4285F4" stroke-width="2.2" />
+    <path d="M 776 392 L 882 354 L 882 382 Z" fill="#FDE68A" opacity="0.45" />
+    <path d="M 776 392 Q 828 378 880 364" class="flow-yellow" />
+    <circle cx="868" cy="368" r="4" fill="#EA4335" />
+
+    <text x="774" y="443" text-anchor="middle" class="mono" fill="#92400E">LSTM · Chronos · Prophet | 25–35% Earlier</text>
+
+    <rect x="648" y="460" width="252" height="28" rx="6" fill="#FEF7E0" />
+    <text x="774" y="478" text-anchor="middle" class="foot" fill="#B06000">Physics-Constrained Prognostics</text>
+  </g>
+
+  
+  <line x1="914" y1="268" x2="940" y2="268" class="flow-yellow" marker-end="url(#arr-yellow)" />
+  <line x1="914" y1="284" x2="940" y2="284" class="flow-yellow" />
+
+  
+  <g id="block-4">
+    <rect x="944" y="52" width="276" height="448" rx="12" fill="#FFFFFF" stroke="#34A853" stroke-width="1.8" />
+    <path d="M 944 64 Q 944 52 956 52 L 1208 52 Q 1220 52 1220 64 L 1220 92 L 944 92 Z" fill="#34A853" />
+    <text x="958" y="77" class="card-head">04 | Explainable AI Agent</text>
+
+    <text x="958" y="112" class="label">Explainable AI · Decoder-Only Transformer</text>
+    <rect x="956" y="120" width="252" height="206" rx="8" fill="#F8FAFC" stroke="#BBF7D0" />
+    <circle cx="969" cy="133" r="3" fill="#EA4335" />
+    <circle cx="979" cy="133" r="3" fill="#FBBC05" />
+    <circle cx="989" cy="133" r="3" fill="#34A853" />
+    <text x="1198" y="136" text-anchor="end" class="mono" fill="#15803D">Decoder-Only Transformer</text>
+    <line x1="956" y1="144" x2="1208" y2="144" stroke="#E2E8F0" />
+
+    <g class="qa-user">
+      <rect x="980" y="154" width="216" height="38" rx="8" fill="#E8F0FE" stroke="#BFDBFE" />
+      <text x="990" y="168" class="mono" fill="#1E40AF">Engineer asks:</text>
+      <text x="990" y="182" class="small" fill="#1E293B">"Why is Pump-02 Bearing 3 spiking?"</text>
+    </g>
+
+    <g class="qa-think">
+      <rect x="968" y="200" width="210" height="24" rx="6" fill="#FEF3C7" />
+      <text x="978" y="215" class="mono" fill="#92400E">Decoder-Only reasoning on incidents...</text>
+    </g>
+
+    <g class="qa-bot">
+      <rect x="968" y="200" width="228" height="114" rx="8" fill="#FFFFFF" stroke="#34A853" stroke-width="1.3" />
+      <circle cx="980" cy="215" r="5" fill="#34A853" />
+      <text x="990" y="218" class="mono" fill="#15803D">Explainable AI Agent:</text>
+      <text x="978" y="235" class="small" fill="#0F172A">Fault: 2X Misalignment + BPFO Wear</text>
+      <text x="978" y="250" class="small" fill="#0F172A">Cause: Mech + Thermal incident fusion</text>
+      <text x="978" y="265" class="small" fill="#0F172A">Limit: ISO 20816-3 Zone C Alert</text>
+      <text x="978" y="280" class="small" fill="#166534">Action: Laser align shaft &amp; re-grease</text>
+      <rect x="978" y="290" width="208" height="16" rx="4" fill="#DCFCE7" />
+      <text x="1082" y="301" text-anchor="middle" class="mono" fill="#166534">Explainable AI · 17-Fault Knowledge</text>
+    </g>
+
+    <rect x="956" y="338" width="252" height="112" rx="8" fill="#F0FDF4" stroke="#BBF7D0" />
+    <path d="M 1042 414 A 40 40 0 0 1 1122 414" fill="none" stroke="#DCFCE7" stroke-width="10" stroke-linecap="round" />
+    <path d="M 1042 414 A 40 40 0 0 1 1122 414" fill="none" stroke="#34A853" stroke-width="10" stroke-linecap="round" class="gauge-arc" />
+    <text x="1082" y="408" text-anchor="middle" class="title" fill="#15803D">92%</text>
+    <text x="1082" y="428" text-anchor="middle" class="sub-label" fill="#166534">SYSTEM HEALTH INDEX</text>
+    <text x="1082" y="441" text-anchor="middle" class="small" fill="#15803D">Explainable · Actionable · Zero Black-Box</text>
+
+    <rect x="956" y="460" width="252" height="28" rx="6" fill="#E6F4EA" />
+    <text x="1082" y="478" text-anchor="middle" class="foot" fill="#137333">Explainable Prescriptive AI</text>
+  </g>
+</svg>
