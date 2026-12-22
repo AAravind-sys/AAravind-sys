@@ -52,12 +52,12 @@ I bridge **first-principles rotating machinery engineering**, a **Multi-Domain H
 
 ## 🔬 How Each Block Works in Production
 
-| Stage | Track | Engineering Responsibility | Real-World Production Execution |
-| :--- | :---: | :--- | :--- |
-| **01. Industry Domain** | 🔵 **Blue** | Rotating Machinery Physics & Standards | **Centrifugal Pump + Motor trains** (BWSSB, BMC, Dover, Lucas TVS, Samudra), **Wind Turbines** (Xsolve), and **Aircraft / Gas Turbine** aero-mechanical principles (**GATE AIR 444**, **ISO 18436-1 Cat II**) |
-| **02. Health Engine & ETL** | 🔴 **Red** | Multi-Domain Sensor Fusion & Daily Events | Production **Health Engine** fusing **Vibration (FFT/Wave)**, **Electrical (ESA)**, **Hydraulic ($Q\text{-}H$)**, and **Thermal** monitoring to identify **17 fault modes** and emit structured **daily module incidents** via SCADA/TDMS/MySQL ETL pipelines |
-| **03. PINN & Forecasting** | 🟡 **Yellow** | Physics-Informed / Encoded ML & Prognostics | **Physics-Informed** ($\mathcal{L}_{total} = \mathcal{L}_{data} + \lambda\mathcal{L}_{physics}$ feedback loop) & **Physics-Encoded** networks mapping Mechanical, Electrical & Hydraulic incidents to **System Health**; **Univariate & Multivariate** numerical + incident-based forecasting (**LSTM, Chronos, Prophet**) |
-| **04. Explainable AI Agent** | 🟢 **Green** | Decoder-Only Transformer Diagnostics | **Explainable AI Agent** powered by **Decoder-Only Transformers** synthesizing Health Engine incident streams with ISO & OEM diagnostic knowledge so engineers ask fault questions and receive grounded, zero-black-box root-cause actions |
+| Stage | Engineering Responsibility | Real-World Production Execution |
+| :--- | :--- | :--- |
+| **01. Industry Domain** | Rotating Machinery Physics & Standards | **Centrifugal Pump + Motor trains** (BWSSB, BMC, Dover, Lucas TVS, Samudra), **Wind Turbines** (Xsolve), and **Aircraft / Gas Turbine** aero-mechanical principles (**GATE AIR 444**, **ISO 18436-1 Cat II**) |
+| **02. Health Engine & ETL** | Multi-Domain Sensor Fusion & Daily Events | Production **Health Engine** fusing **Vibration (FFT/Wave)**, **Electrical (ESA)**, **Hydraulic ($Q\text{-}H$)**, and **Thermal** monitoring to identify **17 fault modes** and emit structured **daily module incidents** via SCADA/TDMS/MySQL ETL pipelines |
+| **03. PINN & Forecasting** | Physics-Informed / Encoded ML & Prognostics | **Physics-Informed** ($\mathcal{L}_{total} = \mathcal{L}_{data} + \lambda\mathcal{L}_{physics}$ feedback loop) & **Physics-Encoded** networks mapping Mechanical, Electrical & Hydraulic incidents to **System Health**; **Univariate & Multivariate** numerical + incident-based forecasting (**LSTM, Chronos, Prophet**) |
+| **04. Explainable AI Agent** | Decoder-Only Transformer Diagnostics | **Explainable AI Agent** powered by **Decoder-Only Transformers** synthesizing Health Engine incident streams with ISO & OEM diagnostic knowledge so engineers ask fault questions and receive grounded, zero-black-box root-cause actions |
 
 ---
 
