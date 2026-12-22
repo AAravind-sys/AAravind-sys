@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 350" width="100%" role="img" aria-label="Flowchart showing how the Health Engine connects through PINN and Forecasting ML and Grounded Domain Knowledge into the Decoder-Only Transformer Explainable AI Agent">
+  <defs>
+    <style>
+      .bg { fill: #FFFFFF; stroke: #E2E8F0; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 16.5px; font-weight: 700; fill: #1E293B; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #64748B; }
+      .head-w { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #1E293B; }
+      .small { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 500; fill: #475569; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9px; font-weight: 600; }
+
+      .flow-red    { stroke: #EA4335; stroke-width: 2.3; stroke-dasharray: 6 5; fill: none; animation: dashFlow 0.9s linear infinite; }
+      .flow-yellow { stroke: #F9AB00; stroke-width: 2.3; stroke-dasharray: 6 5; fill: none; animation: dashFlow 0.9s linear infinite; }
+      .flow-blue   { stroke: #4285F4; stroke-width: 2.3; stroke-dasharray: 6 5; fill: none; animation: dashFlow 0.9s linear infinite; }
+
+      .qa-q   { animation: fadeQ 6s ease-in-out infinite; }
+      .qa-ans { animation: fadeA 6s ease-in-out infinite; }
+
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 22; }
+        to   { stroke-dashoffset: 0; }
+      }
+      @keyframes fadeQ {
+        0%, 6%   { opacity: 0; transform: translateY(3px); }
+        14%, 94% { opacity: 1; transform: translateY(0px); }
+        100%     { opacity: 0; }
+      }
+      @keyframes fadeA {
+        0%, 34%  { opacity: 0; transform: translateY(4px); }
+        44%, 94% { opacity: 1; transform: translateY(0px); }
+        100%     { opacity: 0; }
+      }
+    </style>
+
+    <marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA4335" />
+    </marker>
+    <marker id="a-yel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F9AB00" />
+    </marker>
+    <marker id="a-blu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4285F4" />
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="1156" height="346" rx="14" class="bg" />
+
+  <circle cx="24" cy="26" r="4.5" fill="#EA4335" />
+  <circle cx="38" cy="26" r="4.5" fill="#FBBC05" />
+  <circle cx="52" cy="26" r="4.5" fill="#4285F4" />
+  <circle cx="66" cy="26" r="4.5" fill="#34A853" />
+  <text x="84" y="31" class="title">Health Engine → Explainable AI Agent Connection</text>
+  <text x="1136" y="31" text-anchor="end" class="subtitle">Daily Incidents  →  PINN &amp; Forecasting  →  Domain Knowledge  →  Decoder-Only Transformer Agent</text>
+
+  
+  <rect x="22" y="56" width="232" height="270" rx="11" fill="#FFFFFF" stroke="#EA4335" stroke-width="1.6" />
+  <path d="M 22 67 Q 22 56 33 56 L 243 56 Q 254 56 254 67 L 254 90 L 22 90 Z" fill="#EA4335" />
+  <text x="138" y="77" text-anchor="middle" class="head-w">1. Health Engine Events</text>
+
+  <rect x="36" y="106" width="204" height="58" rx="7" fill="#FEF2F2" stroke="#FECACA" />
+  <text x="48" y="126" class="label" fill="#991B1B">Structured Daily Incidents</text>
+  <text x="48" y="143" class="small">17 fault signatures logged by</text>
+  <text x="48" y="156" class="mono" fill="#B91C1C">asset_id · timestamp · zone</text>
+
+  <rect x="36" y="176" width="204" height="58" rx="7" fill="#FFF7F7" stroke="#FECACA" />
+  <text x="48" y="196" class="label">Multi-Module Flags</text>
+  <text x="48" y="213" class="small">Mechanical · Electrical (ESA)</text>
+  <text x="48" y="226" class="small">Hydraulic (Q-H) · Thermal</text>
+
+  <rect x="36" y="246" width="204" height="64" rx="7" fill="#F8FAFC" stroke="#E2E8F0" />
+  <text x="48" y="266" class="label">Evidence Snapshot</text>
+  <text x="48" y="283" class="small">FFT peaks, RMS velocity,</text>
+  <text x="48" y="297" class="mono" fill="#334155">efficiency η &amp; ΔT delta</text>
+
+  
+  <line x1="254" y1="190" x2="292" y2="190" class="flow-red" marker-end="url(#a-red)" />
+
+  
+  <rect x="296" y="56" width="242" height="270" rx="11" fill="#FFFFFF" stroke="#F9AB00" stroke-width="1.6" />
+  <path d="M 296 67 Q 296 56 307 56 L 527 56 Q 538 56 538 67 L 538 90 L 296 90 Z" fill="#F9AB00" />
+  <text x="417" y="77" text-anchor="middle" class="head-w">2. PINN &amp; Prognostic ML</text>
+
+  <rect x="310" y="106" width="214" height="60" rx="7" fill="#FFFBEB" stroke="#FDE68A" />
+  <text x="322" y="126" class="label" fill="#92400E">System Health Score</text>
+  <text x="322" y="143" class="small">Physics-Informed &amp; Encoded NN</text>
+  <text x="322" y="157" class="mono" fill="#B45309">3 Incident Inputs → Health (0-100%)</text>
+
+  <rect x="310" y="178" width="214" height="60" rx="7" fill="#FFFBEB" stroke="#FDE68A" />
+  <text x="322" y="198" class="label" fill="#92400E">Forecast Horizon</text>
+  <text x="322" y="215" class="small">Numerical &amp; Incident Trends</text>
+  <text x="322" y="229" class="mono" fill="#B45309">Univariate &amp; Multivariate RUL</text>
+
+  <rect x="310" y="250" width="214" height="60" rx="7" fill="#F8FAFC" stroke="#E2E8F0" />
+  <text x="322" y="270" class="label">Feature Attribution (XAI)</text>
+  <text x="322" y="287" class="small">Ranks exact driving sensors</text>
+  <text x="322" y="301" class="mono" fill="#334155">SHAP &amp; Reconstruction Error</text>
+
+  
+  <line x1="538" y1="190" x2="576" y2="190" class="flow-yellow" marker-end="url(#a-yel)" />
+
+  
+  <rect x="580" y="56" width="232" height="270" rx="11" fill="#FFFFFF" stroke="#4285F4" stroke-width="1.6" />
+  <path d="M 580 67 Q 580 56 591 56 L 801 56 Q 812 56 812 67 L 812 90 L 580 90 Z" fill="#4285F4" />
+  <text x="696" y="77" text-anchor="middle" class="head-w">3. Domain Knowledge</text>
+
+  <rect x="594" y="106" width="204" height="58" rx="7" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="606" y="126" class="label" fill="#1E3A8A">ISO &amp; Engineering Rules</text>
+  <text x="606" y="143" class="small">ISO 20816-3 · ISO 18436-1</text>
+  <text x="606" y="156" class="mono" fill="#1D4ED8">Fault-to-Root-Cause Matrix</text>
+
+  <rect x="594" y="176" width="204" height="58" rx="7" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="606" y="196" class="label" fill="#1E3A8A">Station &amp; OEM Manuals</text>
+  <text x="606" y="213" class="small">Diagnostic PDFs &amp; History</text>
+  <text x="606" y="226" class="mono" fill="#1D4ED8">Strict pump_id Filtering</text>
+
+  <rect x="594" y="246" width="204" height="64" rx="7" fill="#F8FAFC" stroke="#DBEAFE" />
+  <text x="606" y="266" class="label">Structured Context Pack</text>
+  <text x="606" y="283" class="small">Merges live ML output +</text>
+  <text x="606" y="297" class="mono" fill="#1E40AF">verified engineering evidence</text>
+
+  
+  <line x1="812" y1="190" x2="850" y2="190" class="flow-blue" marker-end="url(#a-blu)" />
+
+  
+  <rect x="854" y="56" width="284" height="270" rx="11" fill="#FFFFFF" stroke="#34A853" stroke-width="1.8" />
+  <path d="M 854 67 Q 854 56 865 56 L 1127 56 Q 1138 56 1138 67 L 1138 90 L 854 90 Z" fill="#34A853" />
+  <text x="996" y="77" text-anchor="middle" class="head-w">4. Explainable AI Agent</text>
+
+  
+  <rect x="868" y="102" width="256" height="24" rx="5" fill="#E6F4EA" stroke="#86EFAC" />
+  <text x="996" y="118" text-anchor="middle" class="mono" fill="#137333">Engine: Decoder-Only Transformer</text>
+
+  
+  <g class="qa-q">
+    <rect x="868" y="136" width="256" height="44" rx="8" fill="#EFF6FF" stroke="#BFDBFE" />
+    <text x="880" y="153" class="mono" fill="#1E40AF">Plant Engineer Query:</text>
+    <text x="880" y="170" class="small" fill="#0F172A">"What triggered Pump-02 health drop?"</text>
+  </g>
+
+  
+  <g class="qa-ans">
+    <rect x="868" y="190" width="256" height="124" rx="8" fill="#F0FDF4" stroke="#34A853" stroke-width="1.3" />
+    <text x="880" y="209" class="mono" fill="#15803D">Explainable AI Root-Cause Answer:</text>
+    <text x="880" y="227" class="small" fill="#0F172A">• Fault: 2X Misalignment + BPFO Wear</text>
+    <text x="880" y="243" class="small" fill="#0F172A">• Signal: Mech + Thermal Incident Fusion</text>
+    <text x="880" y="259" class="small" fill="#0F172A">• Forecast: ISO Zone C in ~8 days</text>
+    <text x="880" y="275" class="small" fill="#166534">• Action: Laser align &amp; inspect bearing</text>
+    <rect x="880" y="286" width="232" height="19" rx="4" fill="#34A853" />
+    <text x="996" y="299" text-anchor="middle" class="mono" fill="#FFFFFF">Zero Black-Box · Grounded O&amp;M Plan</text>
+  </g>
+</svg>
